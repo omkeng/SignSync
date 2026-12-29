@@ -1,0 +1,2 @@
+vendor/*.exe filter=lfs diff=lfs merge=lfs -text
+vendor/*.dll filter=lfs diff=lfs merge=lfs -text
